@@ -1,0 +1,9 @@
+#!/bin/bash
+
+set -e
+
+DIR=/tmp/tmux-$UID/
+
+for i in $DIR/*; do
+    tmux -L "$(basename "$i")" ls 2> /dev/null || true
+done
