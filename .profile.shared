@@ -133,5 +133,5 @@ if [ ! "${WAYLAND_DISPLAY}" = "" ]; then
    export GDK_BACKEND=wayland,x11
    unset SWAYSOCK
 fi
-# FUCK YOU SYSTEMD
-loginctl enable-linger $(whoami) 2> /dev/null
+# FUCK YOU SYSTEMD, FUCK YOU ALL THE WAY TO FUCKING HELL
+loginctl enable-linger $(whoami) 2> /dev/null < /dev/null
