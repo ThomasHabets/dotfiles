@@ -1,7 +1,7 @@
 # -*- sh -*-
 
-EDITOR=emacs
-VISUAL=emacs
+EDITOR=vim
+VISUAL=vim
 P4DIFF='diff -Nu'
 PAGER=less
 PS_FORMAT=pid,user,tty,wchan:15,cmd
